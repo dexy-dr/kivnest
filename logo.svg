@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kivnest logo">
+  <defs>
+    <linearGradient id="kvn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d543c"/>
+      <stop offset="100%" stop-color="#0d281d"/>
+    </linearGradient>
+    <linearGradient id="kvn-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="kvn-blade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbe7e1"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#kvn-bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="18" y="15" width="8.5" height="33" rx="2" fill="url(#kvn-blade)"/>
+  <path d="M27 31.5L42.5 15h9.2L35.4 31.8 52 48h-9.6L27 32.8z" fill="url(#kvn-blade)"/>
+  <path d="M48 12.5c0 4.8-3.4 8.2-8.2 8.2 0-4.8 3.4-8.2 8.2-8.2z" fill="url(#kvn-accent)"/>
+  <rect x="18" y="51" width="34" height="2.4" rx="1.2" fill="#86efac" fill-opacity="0.65"/>
+</svg>

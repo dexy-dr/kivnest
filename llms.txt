@@ -1,0 +1,13 @@
+# Kivnest (kivnest.shop)
+
+> Direct-to-consumer Indian kitchenware and home essentials storefront offering hygienic stainless steel chopping boards, 2-in-1 glass oil dispenser sprayers, and reusable microfiber cleaning cloth rolls with Pan-India Cash on Delivery (COD) and extra ₹20 off per unit on prepaid orders via WhatsApp (+91 8921947074).
+
+## Products
+- [Stainless Steel Chopping Board](https://kivnest.shop/): 100% food-grade, BPA-free, rust-proof steel cutting board with countertop edge lip. Sizes: 35×31×1.5 cm (₹399, MRP ₹799) and 41×31×1.5 cm (₹499, MRP ₹999). Pack of 1, Silver.
+- [2-in-1 Glass Oil Dispenser & Mist Sprayer](https://kivnest.shop/oil-sprayer): 470 ml clear glass bottle with both fine mist spray and controlled pour modes, leak-proof cap, BPA-free, ergonomic rear handle. Price: ₹299 (MRP ₹599).
+- [Microfiber Cleaning Cloth Roll (20 Pack)](https://kivnest.shop/microfiber-cloth): 20 pre-cut 25×25 cm tear-and-use reusable microfiber sheets on a roll. Super absorbent, lint-free, streak-free, washable & gentle on surfaces. Ideal for kitchen, car, home & garage. Price: ₹269 (MRP ₹599).
+
+## Ordering & Policies
+- Payment: Cash on Delivery (COD) available across India; extra ₹20 off per unit on prepaid UPI/online orders.
+- Checkout: Enter your delivery address directly on any product page to launch a pre-filled WhatsApp order at https://wa.me/918921947074
+- Dispatch: 24–48 hours with 7-day transit damage support.

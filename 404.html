@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Page Not Found | Kivnest Kitchenware</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#0f2d21" />
+  <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --primary: #0f2d21;
+      --primary-light: #1a4734;
+      --accent: #ea580c;
+      --bg: #f3f6f4;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dfe7e2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(29, 84, 60, 0.08), transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(234, 88, 12, 0.07), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+      line-height: 1.5;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 780px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: clamp(22px, 5vw, 40px);
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(15, 45, 33, 0.08);
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+    .brand-link img { width: 42px; height: 42px; display: block; border-radius: 10px; }
+    .brand-link span { font-size: 24px; font-weight: 900; letter-spacing: -0.6px; }
+    .code {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(22px, 5vw, 32px); font-weight: 900; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .lead { color: var(--muted); font-size: 14.5px; max-width: 480px; margin: 0 auto 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      text-align: left;
+      margin-bottom: 22px;
+    }
+    .item {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+      background: #fafcfa;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .item:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary-light);
+      box-shadow: 0 10px 24px rgba(15, 45, 33, 0.08);
+    }
+    .item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid #e2e8f0;
+    }
+    .item strong { display: block; font-size: 13.5px; line-height: 1.3; margin-bottom: 3px; }
+    .price { font-size: 13px; font-weight: 800; color: var(--primary); }
+    .price s { color: #94a3b8; font-weight: 500; margin-left: 4px; }
+    .off { display: inline-block; font-size: 10px; font-weight: 800; color: #fff; background: var(--accent); padding: 1px 6px; border-radius: 5px; margin-left: 4px; }
+    .wa-help {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      gap: 8px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 12px 22px;
+      border-radius: 12px;
+    }
+    footer { margin-top: 16px; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; }
+      .item { flex-direction: row; align-items: center; }
+      .item img { width: 72px; height: 72px; flex-shrink: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a href="/" class="brand-link" aria-label="Kivnest Home">
+      <img src="/logo.svg" width="42" height="42" alt="" />
+      <span>Kivnest</span>
+    </a>
+    <div><span class="code">Error 404 • Page Not Found</span></div>
+    <h1>We couldn't find that page</h1>
+    <p class="lead">That link may have moved, but our bestselling kitchen &amp; home essentials are in stock with Cash on Delivery across India.</p>
+
+    <nav class="grid" aria-label="Popular Kivnest Products">
+      <a href="/" class="item">
+        <img src="/product-thumb.webp" width="200" height="219" alt="Stainless Steel Chopping Board" />
+        <div>
+          <strong>Stainless Steel Chopping Board</strong>
+          <div class="price">₹399 <s>₹799</s> <span class="off">50% OFF</span></div>
+        </div>
+      </a>
+      <a href="/oil-sprayer" class="item">
+        <img src="/oil-thumb.webp" width="200" height="219" alt="2-in-1 Glass Oil Dispenser Sprayer" />
+        <div>
+          <strong>2-in-1 Glass Oil Sprayer (470 ml)</strong>
+          <div class="price">₹299 <s>₹599</s> <span class="off">50% OFF</span></div>
+        </div>
+      </a>
+      <a href="/microfiber-cloth" class="item">
+        <img src="/micro-thumb.webp" width="220" height="241" alt="Microfiber Cleaning Cloth Roll 20 Pack" />
+        <div>
+          <strong>Microfiber Cloth Roll (20 Pack)</strong>
+          <div class="price">₹269 <s>₹599</s> <span class="off">55% OFF</span></div>
+        </div>
+      </a>
+    </nav>
+
+    <a class="wa-help" href="https://wa.me/918921947074?text=Hello%20Kivnest!%20I%20need%20help%20finding%20a%20product." target="_blank" rel="noopener">
+      Chat with us on WhatsApp →
+    </a>
+  </main>
+  <footer>&copy; 2026 Kivnest (kivnest.shop) • Pan-India COD &amp; Prepaid Discounts</footer>
+</body>
+</html>
